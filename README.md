@@ -1,34 +1,48 @@
 # Watchflank for PC
 
-**[Download for Windows · v0.2.9 · 21.6 MB](https://watchflank.com/pc/r/gh-readme-dl)** · [Free Browser Replay Check](https://watchflank.com/replay-check/) · [Interactive 2D Coach Sample](https://watchflank.com/coach/sample/) · [Releases](https://github.com/ImSynem/watchflank-pc/releases/latest) · [Website](https://watchflank.com/pc/r/gh-readme)
+**[Download for Windows · v0.2.9 · 21.6 MB](https://watchflank.com/pc/r/gh-readme-dl)** · [Free Browser Replay Check](https://watchflank.com/replay-check/) · [Interactive 2D Coach Sample](https://watchflank.com/coach/sample/) · [Releases](https://github.com/watchflank/watchflank-pc/releases/latest) · [Website](https://watchflank.com/pc/r/gh-readme)
 
-Windows 10 and 11, 64-bit · Free live tracker + 3 free AI Coach reviews · No Overwolf, no ads, 14 languages
+Windows 10 and 11, 64-bit · Free live tracker + 3 free AI Coach reviews · 14.65 MiB tray idle · No Overwolf, no ads, 14 languages
 
 [![Watchflank for PC](https://watchflank.com/og-pc.jpg)](https://watchflank.com/pc/r/gh-readme)
 
 **Free VALORANT live tracker for Windows** with an F2 scoreboard overlay, OBS rank widget, Crosshair Compare, playable 2D round replays, one-click MP4 clips, and a replay-based AI match coach.
 
-## Try it in your browser right now (zero install)
+## Try AI Coach and Replay Check in your browser
 
-Drop any `.vrf` replay into **[Watchflank Replay Check](https://watchflank.com/replay-check/)** to spot moving first shots, untraded deaths, and your biggest round-losing habits on a smooth 2D tactical minimap with live utility. Everything parses locally inside your browser with zero uploads, and exports a square MP4 clip or Discord share card in one click.
+- [Explore an interactive AI Coach sample review](https://watchflank.com/coach/sample/). Play back a round in 2D and see the moment behind the advice.
+- [Check your own VALORANT replay](https://watchflank.com/replay-check/). Open a `.vrf` file in your browser to see moving first shots and untraded deaths locally with zero uploads, and export a square MP4 clip or Discord share card in one click.
+
+## Install on Windows
+
+**[Download Watchflank 0.2.9 for Windows x64](https://watchflank.com/pc/r/gh-readme-dl)** (21.6 MB) · [SHA256SUMS.txt](https://github.com/watchflank/watchflank-pc/releases/download/v0.2.9/SHA256SUMS.txt) · [Latest release](https://github.com/watchflank/watchflank-pc/releases/latest)
+
+Or install with Scoop (Scoop manages updates automatically; in Windows PowerShell 5.1, run the two commands on separate lines without `&&`):
+
+```powershell
+scoop bucket add watchflank https://github.com/watchflank/watchflank-pc && scoop install watchflank
+```
+
+[Crosshair Generator](https://watchflank.com/crosshair-generator) · [AI Coach](https://watchflank.com/ai-coach)
+
+## Memory with VALORANT closed
+
+In Windows 11 Sandbox, we measured the full Watchflank process tree after five minutes in each state. The idle CPU reading was 0.000%.
+
+| Watchflank | Private working set | Private commit | Processes |
+| --- | ---: | ---: | ---: |
+| In the tray | 14.65 MiB | 18.20 MiB | 1 |
+| Window open | 65.16 MiB | 188.88 MiB | 7 |
+
+We measured Tracker Network's VALORANT Tracker separately on Windows 11 with its window open. The full Overwolf process tree used **446 MiB** of private working set across **9 processes** at the start and **445.4 MiB** across **9 processes** after five minutes. These are medians from three intervals in one running session.
+
+## Try it in your browser right now (zero install)
 
 [![Free VALORANT Replay Check in your browser](https://watchflank.com/replay-check/og.jpg)](https://watchflank.com/replay-check/)
 
 | Playable 2D tactical replay & MP4 clip export (sample match) | One-click Discord Share Card (sample match) |
 |---|---|
 | ![Playable 2D tactical replay clip from a synthetic Ascent sample match](assets/replay-check-2d-demo.gif) | ![1280x720 Discord Share Card from a synthetic Ascent sample match](assets/replay-check-share-card.png) |
-
-## Install
-
-- **Direct Windows installer (recommended):** [Download Watchflank 0.2.9 (21.6 MB)](https://watchflank.com/pc/r/gh-readme-dl) ([SHA256SUMS.txt](https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.9/SHA256SUMS.txt))
-- **Install with Scoop** (Scoop manages updates automatically):
-
-```powershell
-scoop bucket add watchflank https://github.com/ImSynem/watchflank-pc
-scoop install watchflank
-```
-
-[Crosshair Generator](https://watchflank.com/crosshair-generator) · [AI Coach](https://watchflank.com/ai-coach)
 
 ## AI match coach · 3 free beta reviews
 
@@ -84,21 +98,17 @@ The public beta installer is unsigned. After verifying your download below, foll
 
 ## Verify your download
 
-The 0.2.9 installer is 21.6 MB (21,514,603 bytes). Open PowerShell in the folder where you saved the installer and run:
+Open PowerShell in the folder where you saved the installer and run:
 
 ```powershell
 Get-FileHash -LiteralPath '.\Watchflank_0.2.9_x64-setup.exe' -Algorithm SHA256 | Select-Object -ExpandProperty Hash
 ```
 
-Compare the result with the SHA-256 in [SHA256SUMS.txt](https://github.com/ImSynem/watchflank-pc/releases/download/v0.2.9/SHA256SUMS.txt) for version 0.2.9 (uppercase and lowercase letters are equivalent):
-
-```text
-97df6e3d096265f0542d907dcb78d57ab6e1760c86425a4244b7112c81172c37
-```
+Compare the output with the SHA-256 in [SHA256SUMS.txt](https://github.com/watchflank/watchflank-pc/releases/download/v0.2.9/SHA256SUMS.txt) for version 0.2.9 (uppercase and lowercase letters are equivalent).
 
 ## Feedback and bug reports
 
-Open an issue on [GitHub Issues](https://github.com/ImSynem/watchflank-pc/issues/new/choose) or email **support@watchflank.com**.
+Open an issue on [GitHub Issues](https://github.com/watchflank/watchflank-pc/issues/new/choose) or email **support@watchflank.com**.
 
 **Copy diagnostics** in **Settings › App** copies Watchflank's log with player and match IDs stripped, ready to paste into a report.
 
